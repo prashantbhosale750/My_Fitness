@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-card-inner: #f8fafc;
+  --bg-sidebar: #ffffff;
+  --accent-grad-from: #7c3aed;
+  --accent-grad-via: #7c3aed;
+  --accent-grad-to: #9333ea;
+  --volt-bg: #b4f02e;
+  --volt-hover: #c4f549;
+  --volt-text: #090a0f;
+  --accent-highlight: #7c3aed;
+}
+
+html.dark {
+  --bg-canvas: #090a0f;
+  --bg-card: #14151e;
+  --bg-card-inner: #1b1d29;
+  --bg-sidebar: #0e1016;
+  --accent-grad-from: #7c3aed;
+  --accent-grad-via: #7c3aed;
+  --accent-grad-to: #9333ea;
+  --volt-bg: #b4f02e;
+  --volt-hover: #c4f549;
+  --volt-text: #090a0f;
+  --accent-highlight: #b4f02e;
+}
+
+html.theme-instagram {
+  --bg-canvas: #0b060d;
+  --bg-card: #170e1d;
+  --bg-card-inner: #211429;
+  --bg-sidebar: #110916;
+  --accent-grad-from: #833ab4;
+  --accent-grad-via: #e1306c;
+  --accent-grad-to: #f77737;
+  --volt-bg: linear-gradient(135deg, #833ab4 0%, #e1306c 52%, #fcaf45 100%);
+  --volt-hover: linear-gradient(135deg, #9b4dca 0%, #f0447d 52%, #ffc062 100%);
+  --volt-text: #ffffff;
+  --accent-highlight: #f77737;
+}
+
+html.theme-ocean {
+  --bg-canvas: #050c14;
+  --bg-card: #0d1826;
+  --bg-card-inner: #132235;
+  --bg-sidebar: #09131f;
+  --accent-grad-from: #0284c7;
+  --accent-grad-via: #06b6d4;
+  --accent-grad-to: #10b981;
+  --volt-bg: linear-gradient(135deg, #06b6d4 0%, #10b981 100%);
+  --volt-hover: linear-gradient(135deg, #22d3ee 0%, #34d399 100%);
+  --volt-text: #04131c;
+  --accent-highlight: #22d3ee;
+}
+
+@layer base {
+  html {
+    overscroll-behavior-y: none;
+    background-color: var(--bg-canvas);
+  }
+
+  body {
+    overscroll-behavior-y: none;
+    overflow-x: clip;
+    background-color: var(--bg-canvas);
+    min-height: 100dvh;
+  }
+
+  input[type='number']::-webkit-inner-spin-button,
+  input[type='number']::-webkit-outer-spin-button {
+    opacity: 1;
+  }
+
+  .dark input[type='date']::-webkit-calendar-picker-indicator {
+    filter: invert(0.85);
+  }
+}
+
+.app-canvas {
+  background-color: var(--bg-canvas);
+}
+
+html.theme-instagram .app-canvas {
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(225, 48, 108, 0.16), transparent 36%),
+    radial-gradient(circle at 88% 85%, rgba(252, 175, 69, 0.12), transparent 38%);
+}
+
+html.theme-ocean .app-canvas {
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(6, 182, 212, 0.16), transparent 36%),
+    radial-gradient(circle at 85% 85%, rgba(16, 185, 129, 0.12), transparent 38%);
+}
+
+.app-sidebar {
+  background-color: var(--bg-sidebar);
+}
+
+.card {
+  background-color: var(--bg-card);
+  @apply rounded-3xl border border-slate-200/80 p-4 shadow-sm dark:border-white/[0.08] dark:shadow-[0_12px_32px_-12px_rgba(0,0,0,0.75)] sm:p-5;
+}
+
+.card-inner {
+  background-color: var(--bg-card-inner);
+  @apply rounded-2xl border border-slate-100 p-3 dark:border-white/[0.06];
+}
+
+.input-field {
+  @apply w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-violet-500 focus:ring-2 focus:ring-violet-500/20 dark:border-white/10 dark:bg-black/35 dark:text-white dark:placeholder:text-slate-500 dark:focus:border-violet-400;
+}
+
+.btn-primary {
+  background-image: linear-gradient(
+    135deg,
+    var(--accent-grad-from),
+    var(--accent-grad-via),
+    var(--accent-grad-to)
+  );
+  @apply inline-flex items-center justify-center gap-2 rounded-2xl px-4 py-2.5 text-sm font-semibold text-white shadow-lg transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-volt {
+  background: var(--volt-bg);
+  color: var(--volt-text);
+  @apply inline-flex items-center justify-center gap-2 rounded-2xl px-4 py-2.5 text-sm font-bold shadow-lg transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-3.5 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-50 dark:border-white/10 dark:bg-white/[0.06] dark:text-slate-200 dark:hover:bg-white/[0.11];
+}
+
+.nav-active-pill {
+  background-image: linear-gradient(
+    135deg,
+    var(--accent-grad-from),
+    var(--accent-grad-via),
+    var(--accent-grad-to)
+  );
+  color: #ffffff;
+}
+
+.theme-brand-badge {
+  background: var(--volt-bg);
+  color: var(--volt-text);
+}

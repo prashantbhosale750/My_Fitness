@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1638"/>
+      <stop offset="55%" stop-color="#11121B"/>
+      <stop offset="100%" stop-color="#090A0F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#B4F02E" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#7C3AED" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090A0F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="300" fill="url(#bg)"/>
+  <rect width="800" height="300" fill="url(#glow)"/>
+  <!-- Dynamic energy battle-rope curves -->
+  <path d="M0 240 C160 170, 260 280, 440 190 C570 125, 670 215, 800 140" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round"/>
+  <path d="M0 255 C180 210, 310 145, 480 215 C610 265, 700 175, 800 195" stroke="#B4F02E" stroke-opacity="0.4" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Stylized barbell icon on right -->
+  <g transform="translate(565 78) rotate(-12)" opacity="0.9">
+    <rect x="0" y="18" width="16" height="68" rx="6" fill="#2A2D3D" stroke="#8B5CF6" stroke-width="2"/>
+    <rect x="20" y="6" width="20" height="92" rx="7" fill="#1B1D29" stroke="#B4F02E" stroke-width="2.5"/>
+    <rect x="40" y="45" width="96" height="14" rx="7" fill="#E2E8F0" fill-opacity="0.85"/>
+    <rect x="136" y="6" width="20" height="92" rx="7" fill="#1B1D29" stroke="#B4F02E" stroke-width="2.5"/>
+    <rect x="160" y="18" width="16" height="68" rx="6" fill="#2A2D3D" stroke="#8B5CF6" stroke-width="2"/>
+  </g>
+</svg>

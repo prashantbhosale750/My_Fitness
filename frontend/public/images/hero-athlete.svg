@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" fill="none">
+  <defs>
+    <radialGradient id="g1" cx="65%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#4C1D95" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#14151E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B4F02E"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="260" fill="url(#g1)"/>
+  <!-- Subtle dot matrix -->
+  <g fill="#FFFFFF" fill-opacity="0.08">
+    <circle cx="30" cy="28" r="2"/><circle cx="48" cy="28" r="2"/><circle cx="66" cy="28" r="2"/>
+    <circle cx="30" cy="46" r="2"/><circle cx="48" cy="46" r="2"/><circle cx="66" cy="46" r="2"/>
+    <circle cx="260" cy="200" r="2"/><circle cx="278" cy="200" r="2"/><circle cx="296" cy="200" r="2"/>
+  </g>
+  <!-- Athlete silhouette + dumbbell -->
+  <path d="M185 52c15 0 27 12 27 27s-12 27-27 27-27-12-27-27 12-27 27-27Z" fill="#0B0C12" stroke="url(#rim)" stroke-width="2.5"/>
+  <path d="M132 132c14-18 35-26 56-26 24 0 46 11 58 31l16 32c5 10-2 22-14 22h-12l8 48H126l10-56-24-8c-12-4-17-18-9-29l29-14Z" fill="#0B0C12" stroke="url(#rim)" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Dumbbell held up -->
+  <g transform="translate(86 82) rotate(-18)">
+    <rect x="0" y="6" width="12" height="32" rx="4" fill="#B4F02E"/>
+    <rect x="14" y="10" width="8" height="24" rx="3" fill="#8B5CF6"/>
+    <rect x="22" y="18" width="32" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="54" y="10" width="8" height="24" rx="3" fill="#8B5CF6"/>
+    <rect x="64" y="6" width="12" height="32" rx="4" fill="#B4F02E"/>
+  </g>
+</svg>

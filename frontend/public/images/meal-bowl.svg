@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="28" fill="#1A1C28"/>
+  <circle cx="60" cy="60" r="42" fill="#0E0F16" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="2"/>
+  <circle cx="60" cy="60" r="34" fill="#232636"/>
+  <!-- Protein slices -->
+  <ellipse cx="47" cy="52" rx="14" ry="10" transform="rotate(-18 47 52)" fill="#F59E0B" fill-opacity="0.9"/>
+  <ellipse cx="47" cy="52" rx="10" ry="6" transform="rotate(-18 47 52)" fill="#FBBF24"/>
+  <!-- Greens -->
+  <circle cx="72" cy="48" r="11" fill="#22C55E"/>
+  <circle cx="78" cy="63" r="10" fill="#B4F02E"/>
+  <!-- Carbs / grains -->
+  <circle cx="52" cy="73" r="12" fill="#E2E8F0"/>
+  <circle cx="64" cy="76" r="8" fill="#A78BFA"/>
+</svg>
