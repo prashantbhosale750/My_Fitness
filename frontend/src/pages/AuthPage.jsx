@@ -104,9 +104,11 @@ export default function AuthPage() {
         {/* Left Feature Showcase */}
         <div className="hidden space-y-5 lg:block">
           <div className="inline-flex items-center gap-2.5 rounded-2xl border border-white/10 bg-[#14151E] px-3.5 py-2">
-            <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#B4F02E] text-[#090A0F]">
-              <Dumbbell className="h-4 w-4 stroke-[2.5]" />
-            </div>
+            <img
+              src="/images/letmefit-mark.png"
+              alt="LetMeFit logo"
+              className="h-8 w-8 shrink-0 rounded-xl bg-white object-contain p-0.5"
+            />
             <span className="text-sm">
               <BrandName />
             </span>
@@ -165,9 +167,11 @@ export default function AuthPage() {
         {/* Auth Card */}
         <div className="w-full space-y-5">
           <div className="text-center lg:hidden">
-            <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#B4F02E] text-[#090A0F] shadow-lg shadow-[#B4F02E]/20">
-              <Dumbbell className="h-6 w-6 stroke-[2.5]" />
-            </div>
+            <img
+              src="/images/letmefit-logo.png"
+              alt="LetMeFit logo"
+              className="mx-auto mb-3 h-20 w-20 rounded-2xl bg-white object-contain p-1 shadow-lg"
+            />
             <h1 className="text-2xl">
               <BrandName />
             </h1>

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'letmefit-shell-v2'
+const CACHE_NAME = 'letmefit-shell-v3'
 const SHELL_URLS = [
   '/',
   '/index.html',
@@ -6,6 +6,8 @@ const SHELL_URLS = [
   '/icons/icon-192.png',
   '/icons/icon-512.png',
   '/icons/icon-maskable-512.png',
+  '/images/letmefit-logo.png',
+  '/images/letmefit-mark.png',
 ]
 
 self.addEventListener('install', (event) => {

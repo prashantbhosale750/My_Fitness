@@ -71,9 +71,11 @@ export default function OnboardingPage() {
     <div className="app-canvas flex min-h-screen items-center justify-center px-4 py-8 text-slate-900 dark:text-white">
       <div className="w-full max-w-2xl space-y-5">
         <div className="text-center">
-          <div className="theme-brand-badge mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl shadow-lg">
-            <Sparkles className="h-6 w-6" />
-          </div>
+          <img
+            src="/images/letmefit-mark.png"
+            alt="LetMeFit logo"
+            className="mx-auto mb-3 h-14 w-14 rounded-2xl bg-white object-contain p-1 shadow-lg"
+          />
           <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
             Welcome to <BrandName />, {(user?.full_name || 'Athlete').split(' ')[0]}!
           </h1>

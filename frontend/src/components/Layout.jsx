@@ -75,9 +75,11 @@ export default function Layout({ activeTab, onSelectTab, children }) {
       <aside className="app-sidebar hidden md:flex md:w-64 md:shrink-0 md:flex-col md:overflow-y-auto md:border-r md:border-slate-200 md:p-5 dark:md:border-white/[0.06]">
         <div className="mb-8 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="theme-brand-badge flex h-10 w-10 items-center justify-center rounded-2xl shadow-lg">
-              <Dumbbell className="h-5 w-5 stroke-[2.5]" />
-            </div>
+            <img
+              src="/images/letmefit-mark.png"
+              alt="LetMeFit logo"
+              className="h-10 w-10 shrink-0 rounded-2xl bg-white object-contain p-0.5 shadow-lg"
+            />
             <div>
               <p className="text-base">
                 <BrandName />
@@ -161,9 +163,11 @@ export default function Layout({ activeTab, onSelectTab, children }) {
         {/* Mobile Top Bar */}
         <header className="app-sidebar sticky top-0 z-20 flex items-center justify-between border-b border-slate-200/80 px-4 py-3 backdrop-blur dark:border-white/[0.06] md:hidden">
           <div className="flex items-center gap-2.5">
-            <div className="theme-brand-badge flex h-8 w-8 items-center justify-center rounded-xl">
-              <Dumbbell className="h-4 w-4 stroke-[2.5]" />
-            </div>
+            <img
+              src="/images/letmefit-mark.png"
+              alt="LetMeFit logo"
+              className="h-9 w-9 shrink-0 rounded-xl bg-white object-contain p-0.5 shadow"
+            />
             <span className="text-sm">
               <BrandName />
             </span>
